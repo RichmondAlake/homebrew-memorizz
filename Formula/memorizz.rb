@@ -3,8 +3,8 @@ class Memorizz < Formula
 
   desc "Memory-first agent harness and continual-learning control plane"
   homepage "https://github.com/RichmondAlake/memorizz"
-  url "https://files.pythonhosted.org/packages/e1/f5/f7255bfe0ce4c3c96050758e45a9a13e003ff2ac8cc2f4584ed77b14a467/memorizz-0.17.27.tar.gz"
-  sha256 "46ae95f708a99efb168651bc3df532ea720be7ea2546cbd490d7b97b089c3526"
+  url "https://files.pythonhosted.org/packages/36/38/e619dfabdc8de9ce012bee3f2ec862a496a5ebe99eefc11effc08685bbbf/memorizz-0.17.28.tar.gz"
+  sha256 "81a3defb6055dfd2e03a407346cf3ce4fb34bf3f8e9b306fa5b57d3aa22fe874"
   license "PolyForm-Noncommercial-1.0.0"
 
   depends_on "ninja" => :build
